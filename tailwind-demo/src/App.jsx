@@ -2,6 +2,7 @@
 //  import User from './components/User'
  import UserCard from './components/UserCard'
  import Hooks from './components/Hooks'
+ import UseEffect from './components/UseEffect'
 function App(){
   // return(
   //   //   <div className="min-h-screen bg-gray-100 flex items-center justify-center">
@@ -31,7 +32,8 @@ function App(){
      {/* <UserCard name="Yash" role="frontend" city="hinganghat"/> */}
      {/* <UserCard name={shiva} role={backend} city={balapur}/> */}
 
-     <Hooks/>
+     {/* <Hooks/> */}
+     <UseEffect></UseEffect>
 
     </>
    )
